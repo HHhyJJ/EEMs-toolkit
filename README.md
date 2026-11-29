@@ -98,6 +98,67 @@ Windows 10, Python 3.11.7. Main dependencies:
 
 Web frontend: Vue 3, TypeScript, Element Plus, Plotly.js, vue-i18n.
 
+## Preprocessing examples
+
+### Inner filter effect correction
+
+Raw data
+
+![raw](pictures/raw.png)
+
+After correction
+
+![after_ife](pictures/after_ife.png)
+
+### Blank subtraction
+
+![blanked](pictures/blanked.png)
+
+### Raman normalisation
+
+![raman_unit](pictures/raman_unit.png)
+
+### Removing unwanted wavelengths
+
+![subdataset](pictures/subdataset.png)
+
+### Dilution correction
+
+![diluted](pictures/diluted.png)
+
+### Removing Rayleigh and Raman scatter
+
+![cut_scatter](pictures/cut_scatter.png)
+
+### Missing-value interpolation
+
+![interpolate](pictures/interpolate.png)
+
+### (Optional) EEM smoothing with a Gaussian kernel
+
+![smoothed](pictures/smoothed.png)
+
+## PARAFAC analysis examples
+
+- Fit non-negative models for several component numbers.
+- Plot the outlier test plot.
+
+![outlier_plot](pictures/outlier_plot.png)
+
+- Remove outliers, refit the model and inspect the residual and core consistency.
+
+![residual](pictures/residual.png)
+![cc_er](pictures/cc_er.png)
+
+- Run split-half analysis (S4C6T3) and validate the models.
+
+![split_analysis_plot](pictures/split_analysis_plot.png)
+
+- Confirm the number of components, then plot the component fingerprints and loadings.
+
+![fingers](pictures/fingers.png)
+![loadings](pictures/loadings.png)
+
 ## Examples
 
 See `demo1.ipynb` and the `Example/` folder (`Example/demo.xlsx` contains 14 samples).
